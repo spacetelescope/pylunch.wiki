@@ -16,3 +16,4 @@ This is the wiki for PyLunch Nova.  It's main purpose is a moderately disorganiz
 # Git Tutorials
 
 * [Git Immersion](http://gitimmersion.com/)
+* [Atlassian Git Tutorials](https://www.atlassian.com/git/tutorials/)
