@@ -1,9 +1,14 @@
 This is the wiki for PyLunch Nova.  It's main purpose is a moderately disorganized, crowd-sourced list of resources.  Feel free to edit if you think you have something to add!
 
+# Python Data Science Handbook Recorded Sessions
+
+* [Session 1 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=43696243301a89594c6f1400e93be5fd): Covers 01.00 to 01.03 (February 14, 2017)
+
 # Python Language Tutorials
 
 * Official tutorial from the Python documentation ([v3.5](https://docs.python.org/3.5/tutorial/), [v2.7](https://docs.python.org/2.7/tutorial/))
 * [CodeAcademy tutorial](https://www.codecademy.com/learn/python)
+* [Windwhirl Tour of Python](https://github.com/jakevdp/WhirlwindTourOfPython)
 
 
 # Astro or science-oriented Python Tutorials
