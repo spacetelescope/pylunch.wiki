@@ -4,8 +4,10 @@ This is the wiki for PyLunch Nova.  It's main purpose is a moderately disorganiz
 
 * [Session 1 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=43696243301a89594c6f1400e93be5fd): Covers 01.00 to 01.03 (February 14, 2017)
 * [Session 2 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=a696e2d513da396dbff787c8f88c3d74): Covers 01.04 to 01.05 (February 28, 2017)
-* [Session 3 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=94a18dc2f17ad763bcd8e130dd8a6960): Covers 01.06 to 01.08 
-* [Session 4 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=37fcc8ac592389b809329ce309dadff1): Covers 02.00 to 02.02 
+* [Session 3 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=94a18dc2f17ad763bcd8e130dd8a6960): Covers 01.06 to 01.08  (March 28, 2017)
+* [Session 4 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=37fcc8ac592389b809329ce309dadff1): Covers 02.00 to 02.02  (April 11, 2017)
+* [Session 5 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=003d9c0b432e6498de932c0f5b6946b6): Covers 02.XX to 02.YY (April 25, 2017)
+
 
 # Python Language Tutorials
 
