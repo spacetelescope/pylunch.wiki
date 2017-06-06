@@ -22,7 +22,7 @@ This is the wiki for PyLunch Nova.  It's main purpose is a moderately disorganiz
 * [Astropy Tutorials](http://tutorials.astropy.org)
 * [Numpy Tutorial](https://docs.scipy.org/doc/numpy-dev/user/quickstart.html)
 * ["Practical Python for Astronomers"](https://python4astronomers.github.io) (note that this is now rather out-of-date)
-
+* [100 Numpy Exercises](https://github.com/rougier/numpy-100)
 
 # Git Tutorials
 
