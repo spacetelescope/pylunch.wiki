@@ -7,8 +7,8 @@ This is the wiki for PyLunch Nova.  It's main purpose is a moderately disorganiz
 * [Session 3 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=94a18dc2f17ad763bcd8e130dd8a6960): Covers 01.06 to 01.08  (March 28, 2017)
 * [Session 4 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=37fcc8ac592389b809329ce309dadff1): Covers 02.00 to 02.02  (April 11, 2017)
 * [Session 5 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=003d9c0b432e6498de932c0f5b6946b6): Covers 02.XX to 02.YY (April 25, 2017)
-* [Session 6 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=aa1f5c83b73c0b7f9fcfa71ac0c20876): Covers 02.XX to 02.YY (May 9, 2017)
-* [Session 7 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=9b15d2d4482dd566d4603a14726c684f): Covers 02.XX to 02.YY (May 9, 2017)
+* [Session 6 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=aa1f5c83b73c0b7f9fcfa71ac0c20876): Covers 02.XX to 02.06 (May 9, 2017)
+* [Session 7 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=9b15d2d4482dd566d4603a14726c684f): Covers Safari/book tour and  02.06 (May 9, 2017)
 
 # Python Language Tutorials
 
