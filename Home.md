@@ -12,6 +12,7 @@ The full content of the book is [in this GitHub repo](https://github.com/jakevdp
 * [Session 6 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=aa1f5c83b73c0b7f9fcfa71ac0c20876): Covers 02.XX to 02.06 (May 9, 2017)
 * [Session 7 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=9b15d2d4482dd566d4603a14726c684f): Covers Safari/book tour and  02.06 (May 23, 2017)
 * [Session 8 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=0c37b6c5424ac2ab2c64e92aa8840efe): Covers 02.07 to 02.09  (June 6, 2017)
+* [Session 9 Recording](https://bluejeans.com/s/TdY7G): Covers 02.09 through Astropy Units Interlude  (June 20, 2017)
 
 # Python Language Tutorials
 
