@@ -14,6 +14,8 @@ The full content of the book is [in this GitHub repo](https://github.com/jakevdp
 * [Session 8 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=0c37b6c5424ac2ab2c64e92aa8840efe): Covers 02.07 to 02.09  (June 6, 2017)
 * [Session 9 Recording](https://bluejeans.com/s/TdY7G): Covers 02.09 through Astropy Units Interlude  (June 20, 2017)
 * [Session 10 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=3ef38386e3ce4b84aae7c1d8ae1636cc): Covers 03.00 to 03.02  (July 25, 2017)
+* [Session 11 Recording](https://bluejeans.com/s/sWIMI/): Covers 03.02 to 03.03 including Astropy Table/Pandas comparison interlude  (August 5, 2017)
+
 
 
 # Python Language Tutorials
