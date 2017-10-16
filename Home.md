@@ -4,16 +4,18 @@ This is the wiki for PyLunch Nova.  It's main purpose is a moderately disorganiz
 
 The full content of the book is [in this GitHub repo](https://github.com/jakevdp/PythonDataScienceHandbook).
 
-* [Session 1 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=43696243301a89594c6f1400e93be5fd): Covers 01.00 to 01.03 (February 14, 2017)
-* [Session 2 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=a696e2d513da396dbff787c8f88c3d74): Covers 01.04 to 01.05 (February 28, 2017)
-* [Session 3 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=94a18dc2f17ad763bcd8e130dd8a6960): Covers 01.06 to 01.08  (March 28, 2017)
-* [Session 4 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=37fcc8ac592389b809329ce309dadff1): Covers 02.00 to 02.02  (April 11, 2017)
-* [Session 5 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=003d9c0b432e6498de932c0f5b6946b6): Covers 02.XX to 02.YY (April 25, 2017)
-* [Session 6 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=aa1f5c83b73c0b7f9fcfa71ac0c20876): Covers 02.XX to 02.06 (May 9, 2017)
-* [Session 7 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=9b15d2d4482dd566d4603a14726c684f): Covers Safari/book tour and  02.06 (May 23, 2017)
-* [Session 8 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=0c37b6c5424ac2ab2c64e92aa8840efe): Covers 02.07 to 02.09  (June 6, 2017)
+Some of these recordings require you to have the [Webex Player](https://www.webex.com/play-webex-recording.html) installed...
+
+* [Session 1 Recording](https://stsci.box.com/s/qmix7a5dxbqsjpe05si5t30or37x5qe0): Covers 01.00 to 01.03 (February 14, 2017)
+* [Session 2 Recording](https://stsci.box.com/s/ivu3rnifjatj5x3f2t1pvcjya493gx18): Covers 01.04 to 01.05 (February 28, 2017)
+* [Session 3 Recording](https://stsci.box.com/s/s9mbp85vuihyhvixxql2zvik4j86clt8): Covers 01.06 to 01.08  (March 28, 2017)
+* [Session 4 Recording](https://stsci.box.com/s/7xehiautz3qhcq5nv2t08g0fhsa06gvx): Covers 02.00 to 02.02  (April 11, 2017)
+* [Session 5 Recording](https://stsci.box.com/s/50jut54800i7fnos9ebaaxgzysur1xm9): Covers 02.XX to 02.YY (April 25, 2017)
+* [Session 6 Recording](https://stsci.box.com/s/i7v8dkthd00oz2nyqllhi8c8pn1nchwk): Covers 02.XX to 02.06 (May 9, 2017)
+* [Session 7 Recording](https://stsci.box.com/s/1f59vp5ura8koc8a1askgo97hqx0eq4w): Covers Safari/book tour and  02.06 (May 23, 2017)
+* [Session 8 Recording](https://stsci.box.com/s/8cyikogj9so49lse8nzt6ssn1ycax2jz): Covers 02.07 to 02.09  (June 6, 2017)
 * [Session 9 Recording](https://bluejeans.com/s/TdY7G): Covers 02.09 through Astropy Units Interlude  (June 20, 2017)
-* [Session 10 Recording](https://stsci.webex.com/stsci/ldr.php?RCID=3ef38386e3ce4b84aae7c1d8ae1636cc): Covers 03.00 to 03.02  (July 25, 2017)
+* [Session 10 Recording](https://stsci.box.com/s/jsk46uy50tp1zbg5uhtkvxbng4wo06kc): Covers 03.00 to 03.02  (July 25, 2017)
 * [Session 11 Recording](https://bluejeans.com/s/sWIMI/): Covers 03.02 to 03.03 including Astropy Table/Pandas comparison interlude  (August 5, 2017)
 * [Session 11 Recording](https://bluejeans.com/s/jIw8x/): Covers 03.03 through 03.04 (September 5, 2017)
 
