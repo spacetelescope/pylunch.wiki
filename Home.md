@@ -17,7 +17,9 @@ Some of these recordings require you to have the [Webex Player](https://www.webe
 * [Session 9 Recording](https://bluejeans.com/s/TdY7G): Covers 02.09 through Astropy Units Interlude  (June 20, 2017)
 * [Session 10 Recording](https://stsci.box.com/s/jsk46uy50tp1zbg5uhtkvxbng4wo06kc): Covers 03.00 to 03.02  (July 25, 2017)
 * [Session 11 Recording](https://bluejeans.com/s/sWIMI/): Covers 03.02 to 03.03 including Astropy Table/Pandas comparison interlude  (August 5, 2017)
-* [Session 11 Recording](https://bluejeans.com/s/jIw8x/): Covers 03.03 through 03.04 (September 5, 2017)
+* [Session 12 Recording](https://bluejeans.com/s/jIw8x/): Covers 03.03 through 03.04 (September 5, 2017)
+* [Session 13 Recording](https://bluejeans.com/s/yIjLx/): Covers 03.05 through part of 03.07 (September 26, 2017)
+* [Session 14 Recording](https://bluejeans.com/s/lzas7): Covers 03.07 through part of 03.08 (October 31, 2017)
 
 
 
