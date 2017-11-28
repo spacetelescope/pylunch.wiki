@@ -21,6 +21,7 @@ Some of these recordings require you to have the [Webex Player](https://www.webe
 * [Session 13 Recording](https://bluejeans.com/s/yIjLx/): Covers 03.05 through part of 03.07 (September 26, 2017)
 * [Session 14 Recording](https://bluejeans.com/s/lzas7): Covers 03.07 through part of 03.08 (October 31, 2017)
 * [Session 15 Recording](https://bluejeans.com/s/75DFX): Covers remainder of 03.08 (November 13, 2017)
+* [Session 16 Recording](https://bluejeans.com/s/crJE4): Covers 03.09 through part of 03.11, including Astropy.time summary (November 28, 2017)
 
 
 # Python Language Tutorials
